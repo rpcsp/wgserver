@@ -157,19 +157,19 @@ jobs:
 
     steps:
       - name: Download x64 binary
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: wgserver-linux-x64
           path: dist/x64
 
       - name: Download Raspberry Pi binary
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: wgserver-raspberry-pi-armv7
           path: dist/armv7
 
       - name: Download Raspberry Pi legacy binary
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: wgserver-armv7-glibc228
           path: dist/armv7-glibc228
