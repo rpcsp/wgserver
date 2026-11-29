@@ -141,7 +141,7 @@ jobs:
         run: chmod +x target/armv7-unknown-linux-gnueabihf/release/wgserver
 
       - name: Upload binary
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: wgserver-armv7-glibc228
           path: target/armv7-unknown-linux-gnueabihf/release/wgserver
